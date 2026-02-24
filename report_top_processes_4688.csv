@@ -1,0 +1,5 @@
+New_Process_Name,Count
+C:\Program Files\SplunkUniversalForwarder\bin\splunk-winprintmon.exe,4
+C:\Program Files\SplunkUniversalForwarder\bin\splunk-admon.exe,3
+C:\Program Files\SplunkUniversalForwarder\bin\splunk-MonitorNoHandle.exe,1
+C:\Program Files\SplunkUniversalForwarder\bin\splunk-powershell.exe,1
